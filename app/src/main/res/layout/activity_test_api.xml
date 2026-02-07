@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".ui.TestApiActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="API Test Screen"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status: Checking..."
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/testAuthButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test Authentication (POST with credentials)"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/testSimpleLoginButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test Simple Login (GET no credentials)"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/testVideosButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test Videos API"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Results will appear here..."
+        android:background="#f0f0f0"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"
+        android:minHeight="150dp"
+        android:textSize="14sp"/>
+
+    <Button
+        android:id="@+id/backButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back to Main"/>
+
+</LinearLayout>

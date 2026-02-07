@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Connection Test"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/testDirectButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test Direct HTTP Connection"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/testRetrofitButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test Retrofit Connection"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Connection test results..."
+        android:background="#f0f0f0"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"
+        android:minHeight="200dp"/>
+
+    <Button
+        android:id="@+id/backButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back"/>
+
+</LinearLayout>
